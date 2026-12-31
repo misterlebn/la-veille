@@ -3133,6 +3133,7 @@ function menu() {
   if (suite) b('Reprendre : ' + (d.acquis < 4 ? VEILLES[d.acquis].nom.toLowerCase() : 'dernière heure'), 'premier', () => demarrer(d.acquis));
   b(suite ? 'Tout recommencer' : d.fini ? 'Rallumer le phare' : 'Allumer le phare', suite ? 'second' : 'premier', () => demarrer(0));
   b(d.record ? 'Veille sans fin, record ' + d.record : 'Veille sans fin', 'second', () => demarrer('sansfin'));
+  b('Tous les jeux', 'second', () => window.open('https://misterlebn.github.io/','_blank','noopener'));
   $('palmares').textContent = d.meilleur ? (d.meilleur === 12 ? 'Une nuit parfaite : les douze bateaux sont rentrés.' : 'Meilleure nuit : ' + d.meilleur + (d.meilleur > 1 ? ' bateaux' : ' bateau') + ' sur douze.') : '';
 }
 function demarrer(ou) {
